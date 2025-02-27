@@ -1,0 +1,66 @@
+{title: Watching The Wheels}
+{artist: John Lennon}
+
+{define: C/G   frets 3 3 2 0 1 0}
+{define: Fma7  frets x 3 3 2 1 0}
+{define: F     frets x 3 3 2 1 x}
+{define: Am/E  frets 0 0 2 2 1 0}
+{define: Am/G  frets 3 x 2 0 1 0}
+{define: Dm/C  frets x 3 x 2 3 1}
+{define: G/F   frets 1 x 0 0 0 3}
+{define: D9/F# frets 2 x 0 2 1 0}
+
+{start_of_grid 1+4x2}
+Intro || C/G | Fma7 | C/G | Fma7 ||
+{end_of_grid}
+#Intro:  C  F  C  F
+
+{start_of_verse: label="Verse 1"}
+[C/G]People say I'm crazy
+[Fma7]Doing what I'm [C/G]doing
+Well, they [C/G]give me all kinds of warnings
+[Fma7]To save me from [C/G]ruin
+[F]When I say that [Dm]I'm okay, well they [G]look at me kinda strange
+[F]"Surely, you're not [Dm]happy now, you no [G]longer play the game" [G7]
+{end_of_verse}
+
+{start_of_verse: label="Verse 2"}
+People say I'm lazy, Dreaming my life away
+Well they give me all kinds of advice
+Designed to enlighten me
+When I tell them that I'm doing fine watching shadows on the wall
+"Don't you miss the big time boy, you no longer run the ball?"
+{end_of_verse}
+
+{start_of_chorus}
+[F]I'm just [G]sitting here watching the [C]wheels go round and [Am]round
+[F]I really [Am]love to watch them [Dm]roll [Dm/C]
+[G]No longer [G/F]riding on the [Am]merry-go-round [Am/G] [D9/F#]
+[F]I just [Fm]had to let it [C]go
+{end_of_chorus}
+
+{start_of_verse: label="Verse 3"}
+Ah, people asking questions, Lost in confusion
+Well, I tell them there's no problem, Only solutions
+Well, they shake their heads and they look at me, as if I've lost my mind
+I tell them there's no hurry, I'm just sitting here doing time
+{end_of_verse}
+
+[F]I'm just [G]sitting here watching the [C]wheels go round and [Am]round
+[F]I really [Am]love to watch them [Dm]roll [Dm/C]
+[G]No longer [G/F]riding on the [Am]merry-go-round [Am/G] [D9/F#]
+[F]I just [Fm]had to let it [C]go [D9/F#] (x2)
+[F]I just [Fm]had to … let it go [C7]
+
+
+# C: x32010 or 332010
+# F: x3321x
+# Dm: xx0231
+# G: 3x0003 or 320003
+# C/E: 0x2010 or 032010
+# Dm/C: x3x231
+# G/F: 1x0003
+# Am/G: 3x2010
+# D7/F#: 2x0210
+# Fm: 133111
+
