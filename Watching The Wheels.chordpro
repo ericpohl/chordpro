@@ -10,10 +10,8 @@
 {define: G/F   frets 1 x 0 0 0 3}
 {define: D9/F# frets 2 x 0 2 1 0}
 
-{start_of_grid 1+4x2}
-Intro || C/G | Fma7 | C/G | Fma7 ||
-{end_of_grid}
-#Intro:  C  F  C  F
+{c: Intro}
+[C/G]/ / / /   [Fma7]/ / / /   [C/G]/ / / /   [Fma7]/ / / / 
 
 {start_of_verse: label="Verse 1"}
 [C/G]People say I'm crazy
