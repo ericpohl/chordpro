@@ -1,0 +1,88 @@
+{title: Vienna}
+{artist: Billy Joel}
+
+#Intro/Outro Chords:
+# G+: 3x100x
+# F7(13): 131231
+# F#m6(add 11): 20120x
+# C/G: 3x201x
+# Cm/Eb: xx101x
+# D7:x5453x
+# D13: x5450x
+# G: 3x000x
+
+{define: G+    frets 3 x 1 0 0 x}
+{define: F13   frets 1 3 1 2 3 1}
+{define: F#m6  frets 2 0 1 2 0 x}
+{define: C/G   frets 3 x 2 0 1 0}
+{define: Cm/Eb frets x x 1 0 1 x}
+{define: D7  base-fret 3 frets x 3 2 3 1 x}
+{define: D13 base-fret 3 frets x 3 2 3 0 x}
+{define: A/B   frets x 2 2 2 2 x}
+{define: B     frets x 2 4 4 4 x}
+{define: F#m7  frets 2 4 2 2 2 2}
+{define: Em/D  frets x x 0 0 0 0}
+{define: Eb9 base-fret 5 frets x 2 1 2 2 2}
+{define: D/F#  frets 2 x 0 2 3 2}
+{define: G/A   frets x 0 0 0 0 3}
+
+{c: Intro}
+[G+]/ / / /  [F13]/ / / /  [F#m6]/ / / /  [C/G]/ / / /  
+[Cm/Eb]/ / / / [D7]/ / [D13]/ / [G]/ / / / | / / / /
+
+{sov: Verse 1}
+[Em]Slow down, you [G]crazy child
+You're [D]so ambitious for a [F]juvenile
+But then if [C]you're so smart, well, tell me
+[G]Why are you still so a[A]fraid? Mm [A/B] / / [B] / / 
+[Em]Where's the fire, what's the [G]hurry about?
+You'd better [D]- cool it off before you [F]burn it out
+You've got [C]so much to do
+And only [G]so many hours in a [F#m7]day [A/B] / / [B] / /
+{eov}
+
+{soc}
+[C]But you know that when the [D]truth is told
+[G]That you can get what you want or you can [Em]just get [Em/D]old
+You're gonna [C]- kick off before you [F#m7]even get [B7]halfway [Em7]through, ooh [A]
+When will you [Eb9]realize, [D7]Vienna waits for [G]you?
+{eoc}
+
+{sov: Verse 2}
+[Em]Slow down, you're [G]doin' fine
+You can't be [D]everything you wanna be be[F]fore your time
+Although it's [C]so romantic on the [G]borderline
+To[A]night, to[A/B]night [B]
+[Em]Too bad, but it's the [G]life you lead
+You're so [D]ahead of yourself that you for[F]got what you need
+Though you can [C]see when you're wrong
+You know, you [G]can't always see when you're [F#m7]right, you're [A/B]right [B]
+{eov}
+
+{soc}
+[Em]You've got your passion, you've [D]got your pride
+[G]But don't you know that [D/F#]only fools are [Em]satis[Em/D]fied?
+[C]Dream on, but don't i[F#m7]magine they'll [B7]all come [Em7]true, [A]ooh
+When will you [Eb9]realize, [D7]Vienna waits for [G]you?
+{eoc}
+
+{c: Instrumental}
+[Em]/ / / /   [G]/ / / /   [D]/ / / /    [F]/ / / /
+[C]/ / / /   [B]/ / / /   [F#m7]/ / / /  [A/B]/ / [B]/ / 
+
+{soc}
+[C]Slow down, you [D]crazy child
+Take the [G]phone off the hook and disap[Em]pear for aw[Em/D]hile
+[C]It's alright, you can af[F#m7]ford to lose a [B7]day or [Em7]two, [A]ooh
+When will you [Eb9]realize [D7]Vienna waits for [G]you?
+{eoc}
+
+[C]And you know that when the [D]truth is told
+That you can [G]get what you want or you can [Em]just get [Em/D]old 
+You're gonna [C]- kick off before you [F#m7]even get [B7]halfway [Em7]through, [A]ooh
+Why don't you [Eb9]realize [D7]Vienna waits for [G]you? [E7]
+When will you [G/A]realize [D7]Vienna waits for [G]you?
+
+{c: Outro}
+[G+]/ / / /  [F13]/ / / /  [F#m6]/ / / /  [C/G]/ / / /  [Cm/Eb]/ / / / [D7]/ / [D13]/ / G
+
