@@ -1,17 +1,22 @@
 {title: Crazy}
 {artist: Patsy Cline}
-{diagrams: off}
+
+{define: C#dim base-fret 3 frets x 2 3 1 3 x}
+{define: D7  base-fret 3 frets x 3 2 3 1 x}
+{define: Bbdim frets x 1 2 0 2 x}
+{define: G7/B frets x 2 3 0 3 x}
+{define: G7+ frets 3 x 3 4 4 x}
 
 {sov}
-[C]Crazy [Bb]
-I'm [A7]crazy for feeling so [Dm]lonely [A7+] [Dm7] 
+[C]Crazy
+I'm [A7]crazy for feeling so [Dm]lonely [A7] [Dm] 
 I'm [G7]crazy
 Crazy for feeling so [C]blue [C#dim] [Dm] [G7]
 {eov}
 
 {sov}
-[C]I knew [Bb]
-You'd [A7]love me as long as you [Dm]wanted [A7+] [Dm7]
+[C]I knew
+You'd [A7]love me as long as you [Dm]wanted [A7] [Dm]
 And then [G7]some day
 You'd leave me for somebody [C]new [F] [C] [C7]
 {eov}
@@ -25,7 +30,7 @@ What in the world did I [G]do? [Am7] [Bbdim] [G7/B] [G7+]
 
 {sov}
 Oh, [C]crazy
-For [A7]thinking that my love could [D7]hold you [A7+] [Dm7]
+For [A7]thinking that my love could [Dm]hold you [A7] [Dm]
 I'm [F]crazy for [Em]trying
 And [Dm]crazy for [C#dim]crying
 And I'm [Dm]crazy for [G7]loving [F]you [C]
