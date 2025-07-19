@@ -467,7 +467,7 @@ settings.strict : true
 // By default, a page has:
 
 // Three-part title format specification, left, center, right.
-# pdf.formats.default.title : [ "" "" "" ]
+pdf.formats.default.title : [ "","" "" ]
 
 // Three-part title format specification, left, center, right.
 # pdf.formats.default.subtitle : [ "" "" "" ]
@@ -481,10 +481,10 @@ settings.strict : true
 // The first page of a song has:
 
 // Three-part title format specification, left, center, right.
-# pdf.formats.title.title : [ "" "%{title}" "" ]
+pdf.formats.title.title : [ "" "%{title}" "" ]
 
 // Three-part title format specification, left, center, right.
-# pdf.formats.title.subtitle : [ "" "%{subtitle}" "" ]
+pdf.formats.title.subtitle : [ "" "by %{artist}" "" ]
 
 // Three-part title format specification, left, center, right.
 # pdf.formats.title.footer : [ "" "" "%{page}" ]

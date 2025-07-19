@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# This script converts a ChordPro file to PDF using the chordpro command.
+input="$1"
+output="${input%.*}.pdf"
+
+chordpro --config=modern3 --diagrams=user --verbose --config=./chordpro.json -o "$output" "$input"
+code "$output"
