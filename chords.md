@@ -23,6 +23,7 @@ Chords
 | C(add9)| x32033 | | Works well with 4-finger G (320033)
 | Cma7   | x32000 |
 | Cm     | x35543 | | Barre chord, Am shape
+| Cm     | xx5543 | | Technically Cm/G
 | Cm7    | x35343 | | Barre chord, Am7 shape
 | Cm(ma7)| x3100x |
 | Cm(add9)| x3103x |
@@ -123,15 +124,17 @@ Chords
 | F      | 10321x | T0RMIx
 | F/G    | 3x321x |  | Movable
 | F/A    | x03211 |
-| F/C    | x3321x | Can be used in place of a regular F chord in many situations. Movable
-| F/D    | xx0211 | AKA Dm7
-| F/Eb   | xx1211 | Movable
+| F/C    | x3321x | | Can be used in place of a regular F chord in many situations. Movable
+| F/D    | xx0211 | | AKA Dm7
+| F/Eb   | xx1211 | | Movable
 | F/E    | 0x3211 |
+| F6     | 1x323x | TxRMPx | Or 10323x
 | F(add9)| xx3213 | | Can sometimes be substituted for F
 | Fma7   | xx3210 | | Can sometimes be substituted for F
 | Fma7/C | x33210 |
 | Fm     | xx3111 |
 | Fm7    | xx3544 | xxIRMM or xxIPMR | Has a bar with the middle finger
+| F+     | 1x322x | TxRIMx |
 
 
 
@@ -197,6 +200,7 @@ Chords
 | A7     | x02020 |
 | A7     | x02223 |
 | A7     | x05650 |
+| A7     | x0565x |
 | A9     | x05657 |
 | A13    | x0567x |
 | A13    | x05677 | | With added 9
@@ -208,7 +212,7 @@ Chords
 | Adim7  | x01212 |
 | Adim7  | x04545 |
 | A+     | x0322x |
-| A+     | x0766x |
+| A+     | x0766x | 
 | A7+    | x0302x |
 | A7+    | x0566x | 
 | A7b5   | x0564x | x0MPIx
@@ -221,6 +225,7 @@ Chords
 | Bb     | xx333x | |
 | Bb6    | 650066 |
 | Bbma9  | x1021x |
+| Bbm    | xx3321 |
 | Bbdim7 | x1012x |
 
 ## B Chords
@@ -230,6 +235,7 @@ Chords
 | B/A    | x0444x |
 | Bm     | x24432 | | Barre chord, Am shape
 | Bm     | x2443x |
+| Bm     | xx4432 | | Technically Bm/F#
 | Bm7    | x24232 | | Barre chord, Am7 shape
 | Bm7    | x2023x |
 | Bm7    | x20202 |
@@ -240,7 +246,7 @@ Chords
 
 # Movable Chords (no open strings)
 
-Root-6 Chords
+## Root-6 Chords
 
 | Chord      | Frets  | Fingering | Comments |
 |------------|--------|-----------|----------|
@@ -280,14 +286,18 @@ Root-6 Chords
 | Am7b5      | 5x554x | MxRPIx   | A little difficult |
 
 
-Root-5 Chords
+## Root-5 Chords
 
 | Chord      | Frets  | Fingering | Comments |
 |------------|--------|-----------|----------|
 | D          | x5777x | xIRRRx    | Barre chord (A shape) |
 | D          | x5423x | xPRIMx    | C shape. A bit stretchy on lower frets |
+| E/D        | x5645x | xMPIRx    |
+| E/D        | X5x454 | xRxIPM    |
 | C/D        | x5555x | xIIIIx    |
 | Bb/D       | x5333x | xPIIIx or xRIIIIx |
+| A/D        | x57655 | xIRMII    | Barre chord
+| G/D        | x5543x | xRPMIx    | AKA G/D. VERY useful 
 | D6         | x5443x | xPMIRx    |
 | Dma7       | x57675 | xIRIPI   | Barre chord (Ama7 shape)|
 | Dma7       | x5767x | xIRMPx   |
@@ -316,14 +326,8 @@ Root-5 Chords
 | D7+        | x5x576 | xIxMPR   | A little awkward
 | Dm7b5      | x5656x | xIRMPx   |
 
-Other chords starting on 5th string
-| Chord      | Frets  | Fingering | Comments |
-|------------|--------|-----------|----------|
-| G          | x5543x | xRPMIx    | AKA G/D. VERY useful 
-| A/D        | x57655 | xIRMII    | Barre chord
 
-
-Root-4 Chords
+## Root-4 Chords
 
 | Chord      | Frets  | Fingering | Comments |
 |------------|--------|-----------|----------|
@@ -351,11 +355,6 @@ Other chords starting on 4th string
 |------------|--------|-----------|----------|
 | Cm         | xx5543 | xxRPMI    | AKA Cm/G
 
-
-E chords with open 6 string
-
-| Chord      | Frets  | Fingering | Comments |
-|------------|--------|-----------|----------|
 
 A chords with open 5 string
 | Chord      | Frets  | Fingering | Comments |
