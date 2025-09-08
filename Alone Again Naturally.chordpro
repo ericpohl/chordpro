@@ -1,25 +1,38 @@
 {title: Alone Again (Naturally)}
 {artist: Gilbert O'Sullivan}
+{capo: 1}
+
+{define: F frets 1 x 3 2 1 x}
+{define: F+ frets 1 x 3 2 2 x}
+{define: F6 frets 1 x 3 2 3 x}
+{define: Cm7 base-fret 3 frets x 1 3 1 2 x}
+{define: Am7b5 base-fret 3 frets x 0 3 3 2 x}
+{define: Gm7 frets 3 x 3 3 3 x}
+{define: Gm7b5 frets 3 x 3 3 2 x}
+{define: D7b9 base-fret 4 frets x 2 1 2 1 x}
+{define: C7b9 frets x 3 2 3 2 x}
+{define: Ab base-fret 4 frets 1 x 3 2 1 x}
+{define: D7b5 base-fret 4 frets x 2 3 2 3 x}
 
 {sov}
-In a [Gb]little while from now
-If I'm [Bbm7]not feeling any less sour
-I [Dbm7]promise myself to treat myself
-And [Bbm7b5]visit a nearby [Eb7b9]tower
+In a [F]little while from now
+If I'm [Am7]not feeling any less sour
+I [Cm7]promise myself to treat myself
+And [Am7b5]visit a nearby [D7b9]tower
 
-And [Abm]climbing to the [Abm7]top
-Will [Abm7b5]throw myself off
-In an [Gb]effort to make [Gb+]clear to whomever
-[Gb6]What it's like when you're [F7]shattered
+And [Gm]climbing to the [Gm7]top
+Will [Gm7b5]throw myself off
+In an [F]effort to make [F+]clear to whomever
+[F6]What it's like when you're [E7]shattered
 
-Left [Bbm]standing in the lurch
-At a [Bbm7b5]church where people [Eb7b9]saying
-My [Abm]God, that's tough, she [Abm7]stood him up
-No [Abm7b5]point in us remaining
+Left [Am]standing in the lurch
+At a [Am7b5]church where people [D7b9]saying
+My [Gm]God, that's tough, she [Gm7]stood him up
+No [Gm7b5]point in us remaining
 
-We [Gb]may as well go home
-As [Bbm7]I did on my [Eb9]own
-A[Abm7]lone again, [Db7b9] natural[Gb]ly
+We [F]may as well go home
+As [Am7]I did on my [D9]own
+A[Gm7]lone again, [C7b9] natural[F]ly
 {eov}
 
 {sov}
@@ -44,11 +57,11 @@ Alone again, naturally
 {eov}
 
 {sob}
-It [A]seems to me that there are more hearts
-[E]Broken in the world that can't be [Abm7b5]mended
-[Eb7b9]Left unat[A]tended
-[Eb7b5]What do we [Dbma7]do?
-What do we [Abm7]do? [Db7]
+It [Ab]seems to me that there are more hearts
+[Eb]Broken in the world that can't be [Gm7b5]mended
+[C7b9]Left unat[Ab]tended
+[D7b5]What do we [Cma7]do?
+What do we [Gm7]do? [C7b9]
 {eob}
 
 {c: Instrumental}
