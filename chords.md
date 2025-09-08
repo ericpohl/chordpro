@@ -37,8 +37,9 @@ Chords
 
 | Chord  | Frets  | Fingering | Comments |
 |--------|--------|-----------|----------|
-| D      | xx0232 | xx0IRM
+| D      | xx0232 | xx0IRM    |
 | D/E    | 0xx232 |           | Best for fingerstyle
+| D/E    | 0x2232 | 0xIIMI    | Mute A string with tip of index finger
 | D/F#   | 200232 | T00IRM    |
 | D/G    | 3x0232 | Rx0IPM or Tx0IRM   |
 | D/A    | x00232 |
@@ -47,6 +48,7 @@ Chords
 | D/C#   | x4x232 | xPxIRM
 | D6     | xx0202 |
 | D6     | xx0432 |
+| D(add4)| x54030 | | Regular C chord slid up 2 frets
 | Dma7   | xx0222 |
 | Dm     | xx0231 | xx0MPI
 | Dm/G   | 3x0231 | Rx0MPI | Movable for fingerstyle: 3xx231
@@ -101,6 +103,7 @@ Chords
 | Em7    | xx2030 |
 | Em9    | 020002 |
 | Em9    | 02x032 |
+| Em9    | 0x4030 | 
 | Em(ma7)| 02100x |
 | Em(ma9)| 021002 |
 | E7     | 020100 |
@@ -178,7 +181,9 @@ Chords
 | A      | x02220 |
 | A      | x02225 | | The "long A"
 | A/B    | x2222x | | Movable
+| A/B    | x2x220 |
 | A/C#   | x4222x | | Movable
+| A/C#   | x4x220 |
 | A/D    | xx0220 |
 | A/E    | 002220 |
 | A/F#   | 2x222x | TxIIIx | Movable
@@ -197,6 +202,7 @@ Chords
 | Am7    | x05555 |
 | Am9    | x05557 |
 | Am(ma7)| x02110 |
+| Am11   | x0553x | x0RPIx |
 | A7     | x02020 |
 | A7     | x02223 |
 | A7     | x05650 |
@@ -253,6 +259,7 @@ Chords
 | A          | 577655 |          | Barre chord (E shape)
 | A          | 57765x | TRPMIx   |
 | A          | 5x765x | IxPRMx   |
+| A          | 5x222x | PxIIIx   | G-shape. Good for Bm-A-G transitions. Easier a little further up the neck.
 | B/A        | 5x444x | RxIIIx   |
 | A6         | 5x767x | IxRMPx   |
 | A(add9)    | 5xx657 | IxxRMP   |
@@ -292,12 +299,14 @@ Chords
 |------------|--------|-----------|----------|
 | D          | x5777x | xIRRRx    | Barre chord (A shape) |
 | D          | x5423x | xPRIMx    | C shape. A bit stretchy on lower frets |
+| D          | x57x7x | xIRxPx    | "Power chord" style
 | E/D        | x5645x | xMPIRx    |
 | E/D        | X5x454 | xRxIPM    |
 | C/D        | x5555x | xIIIIx    |
+| C/D        | x5x553 | xMxRPI    |
 | Bb/D       | x5333x | xPIIIx or xRIIIIx |
 | A/D        | x57655 | xIRMII    | Barre chord
-| G/D        | x5543x | xRPMIx    | AKA G/D. VERY useful 
+| G/D        | x5543x | xRPMIx    | AKA G. VERY useful 
 | D6         | x5443x | xPMIRx    |
 | Dma7       | x57675 | xIRIPI   | Barre chord (Ama7 shape)|
 | Dma7       | x5767x | xIRMPx   |
@@ -307,6 +316,7 @@ Chords
 | Dm         | x57765 | xIRPMI   | Barre chord (Am shape)
 | Dm         | x5776x | xIRPMx   |
 | Dm         | x5x765 | xIxPRM   |
+| Dm         | x57x6x | xIRxMx   | "Power chord" style
 | Dm6        | x5x465 | xMxIPR   |
 | Dm7        | x57565 | xIRIMI   | Barre chord (Am7 shape)|
 | Dm7        | x5756x | xIRIMx   |
