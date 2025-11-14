@@ -81,6 +81,7 @@ Chords
 | E      | xx2100 |
 | E/F#   | 2x2100 |
 | E/G#   | 4x2400 | 
+| E/G#   | 4xx454 | | Fingerstyle
 | E/A    | x02100 |
 | E/B    | x22100 |
 | E/C#   | x42100 | xPMI00    | AKA C#m7. Stretchy.
@@ -110,6 +111,7 @@ Chords
 | E7     | 022130 |
 | E7     | 0767xx | 0MIRxx
 | E7     | 076700 |
+| E7/G#  | 4x2430 | RxIPM0
 | E9     | 076777 |
 | E9     | 020102 |
 | E13    | 020120 |
@@ -168,10 +170,13 @@ Chords
 | G7     | 3x0001 |
 | G7     | 32303x |
 | G7/B   | x2303x |
+| G7/D   | xx0001 |
+| G7/D   | x5343x | xPIRMx |
 | G13    | 323000 |
 | Gsus4  | 3x0013 |
 | G7sus  | 3x0011 |
 | G7(no 3rd)| 3x303x |
+| Gdim7  | 3x202x | RxI0Mx |
 | G+     | 321003 |
 
 
@@ -200,6 +205,7 @@ Chords
 | Am7    | x02213 |
 | Am7    | x0555x |
 | Am7    | x05555 |
+| Am9    | x05500 |
 | Am9    | x05557 |
 | Am(ma7)| x02110 |
 | Am11   | x0553x | x0RPIx |
@@ -210,7 +216,9 @@ Chords
 | A9     | x05657 |
 | A13    | x0567x |
 | A13    | x05677 | | With added 9
+| A7b9   | x02323 |
 | A7b9   | x05656 |
+| A7b9   | x0532x |
 | Asus4  | x02230 |
 | Asus2  | x02200 |
 | A7sus  | x02030 |
@@ -246,6 +254,7 @@ Chords
 | Bm7    | x2023x |
 | Bm7    | x20202 |
 | B7     | x21202 |
+| B7/F#  | 2x1202 |
 | Bsus4  | x24400 |
 | B+     | x2100x |
 
@@ -307,6 +316,7 @@ Chords
 | Bb/D       | x5333x | xPIIIx or xRIIIIx |
 | A/D        | x57655 | xIRMII    | Barre chord
 | G/D        | x5543x | xRPMIx    | AKA G. VERY useful 
+| G7/D       | x5343x | xPIRMx    |
 | D6         | x5443x | xPMIRx    |
 | Dma7       | x57675 | xIRIPI   | Barre chord (Ama7 shape)|
 | Dma7       | x5767x | xIRMPx   |
