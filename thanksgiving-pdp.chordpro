@@ -1,10 +1,14 @@
 {title: Thanksgiving}
 {artist: Poi Dog Pondering}
 
+{define: G       frets 3 2 0 0 3 3}
+{define: A7sus   frets x 0 2 2 3 3}
+{define: Cadd9   frets x 3 2 0 3 3}
+
 {c: Intro}
 [G] [A7sus] [Cadd9] [G] [D] [G] [D]
 
-{sov}
+{sov: label="Verse 1"}
 [G]Somehow I [A7sus]find myself [Cadd9]far out of [G]line
 From the [D]ones I had [G]drawn [D]
 [G]Wasn't the [A7sus]best of paths, [Cadd9]you could at[G]test to that
@@ -15,57 +19,64 @@ Had [D]turned out our [G]gain? [D]
 [D]Was paid in [G]vain? [D]
 {eov}
 
-{sov}
+{sov: label="Verse 2"}
 [G]There was no [A7sus]pot of gold, [Cadd9]hardly a [G]rainbow
-[D]Lighting my way
+[D]Lighting my [G]way [D]
 But [G]I will be [A7sus]true to those [Cadd9]red, black and [G]blues
-That [D]colored those days
+That [D]colored those [G]days [D]
 [G]Would our paths [A7sus]cross if [Cadd9]every great [G]loss
 Had [D]turned out our [G]gain? [D]
 [G]Would our paths [A7sus]cross if the [Cadd9]pain it had [G]cost us
 [D]Was paid in [G]vain? [D]
 {eov}
 
-{soc}
+{soc label="Chorus"}
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 {eoc}
 
-{sov}
+{c: Interlude}
+[G] [A7sus] [Cadd9] [G] [D] [G] [D]
+
+{new_page}
+{sov: label="Verse 3"}
 [G]I owe my [A7sus]soul to each [Cadd9]fork in the [G]road
 Each [D]misleading [G]sign [D]
 'Cause [G]even in [A7sus]solitude, [Cadd9]no bitter [G]attitude
-Can [D]dissolve my sweetest [G]find [D]
+Can [D]dissolve my [G]sweetest [D]find
 {eov}
 
-{soc}
+{soc label="Chorus"}
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
-[G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D] [D]
+[G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 {eoc}
 
-{sob}
+[D]
+
+{sob: label="Bridge"}
 [Em]That made it [D]right [Cadd9]
-[A7sus]That made it [D]right [Cadd9]
-[A7sus]That made it [D]right [Cadd9]
+[Am]That made it [D]right [G]
 [Em]That made it [D]right [Cadd9]
-[A7sus]That made it [D]right [G]
-[G] [D]
+[Am]That made it [D]right [G]
 {eob}
 
-{sov}
+[Em] [D]
+
+{sov: label="Verse 4"}
 [G]Would our paths [A7sus]cross if [Cadd9]every great [G]loss
 Had [D]turned out our [G]gain? [D]
 [G]Would our paths [A7sus]cross if the [Cadd9]pain it had [G]cost us
 [D]Was paid in [G]vain? [D]
 {eov}
 
-{soc}
+{soc label="Chorus"}
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 [G]Tha - [A7sus]anks - [Cadd9]giving for [G]every wrong [D]move [G] [D]
 {eoc}
 
-# Simplify bridge:
-[Em7] [Dsus] [Cadd9] [Cadd9] x4, hold on the last one
+{c: Outro - play 2x}
+[G] [A7sus] [Cadd9] [G] [D] [G] [D]
+[G]
