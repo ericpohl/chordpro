@@ -78,6 +78,7 @@ Chords
 | Chord  | Frets  | Fingering | Comments |
 |--------|--------|-----------|----------|
 | E      | 022100 |
+| E      | 0x2100 | | Sometimes useful to play the E quickly
 | E      | xx2100 |
 | E/F#   | 2x2100 |
 | E/G#   | 4x2400 | 
@@ -87,6 +88,8 @@ Chords
 | E/C#   | x42100 | xPMI00    | AKA C#m7. Stretchy.
 | E/D    | xx0100 |
 | E/D#   | xx1100 |
+| E5     | 022x00 |
+| E5     | 0224x0 |
 | E6     | 022120 |
 | Ema7   | 02110x |
 | E(add9)| 022102 |
@@ -198,13 +201,14 @@ Chords
 | A(add9)| x0242x | x0IPIx |
 | A6/9   | x02422 | x0IPII |
 | Ama7   | x02120 |
-| Ama9   | x02100 | AKA E/A
+| Ama9   | x02100 | | AKA E/A
 | Am     | x02210 |
 | Am6    | x02212 |
 | Am7    | x02010 |
 | Am7    | x02213 |
 | Am7    | x0555x |
 | Am7    | x05555 |
+| Am9    | x02413 | x0MPIR | A bit stretchy
 | Am9    | x05500 |
 | Am9    | x05557 |
 | Am(ma7)| x02110 |
