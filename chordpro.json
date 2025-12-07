@@ -484,7 +484,8 @@ pdf.formats.default.title : [ "","" "" ]
 pdf.formats.title.title : [ "" "%{title}" "" ]
 
 // Three-part title format specification, left, center, right.
-pdf.formats.title.subtitle : [ "" "by %{artist}" "" ]
+pdf.formats.title.subtitle : [ [""  "%{artist|by %{artist}}" "" ]
+                               [ "%{capo|Capo on fret %{}}" "" "" ] ]
 
 // Three-part title format specification, left, center, right.
 # pdf.formats.title.footer : [ "" "" "%{page}" ]
