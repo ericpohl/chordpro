@@ -1,0 +1,47 @@
+{title: Happy Xmas (War Is Over)}
+{artist: John Lennon}
+
+{define: Bsus4 frets x 2 4 4 x 0}
+{define: E(add9) frets 0 4 2 1 0 0}
+{define: Em(ma7) frets 0 2 2 0 4 x}
+{define: Em(add9) frets 0 2 2 0 0 2}
+
+{sov label="Verse 1"}
+So this is [A]Christmas [Asus2] [Asus4] 
+And [A]what have you [Bm]done [Bsus2] [Bsus4]
+A[Bm]nother year [Esus4]over [E] 
+[E(add9)]And a [E]new one just be[A]gun [Asus2] [Asus4]
+And [A]so this is [D]Christmas [Dsus2] [Dsus4]
+I [D]hope you have [Em]fun [Em(ma7)] [Em(add9)]
+[Em]The near and the [Asus4]dear one [A] [Asus2]
+[A]The old and the [D]young [Dsus2] [Dsus4]
+{eov}
+
+{soc}
+A [D]very Merry [G]Christmas
+And a happy New [A]Year
+Let's hope it's a [Em]good one
+[G]Without any [D]fear [E]
+{eoc}
+
+{sov label="Verse 2"}
+And so this is [A]Christmas (war [Asus2]is [Asus4]o - [A]ver)
+For weak and for [Bm]strong (if [Bsus2]you [Bsus4]want [Bm]it)
+For rich and the [Esus4]poor ones (war [E]is [E(add9)]o - [E]ver)
+The road is so [A]long (now) [Asus2] [Asus4] [A]
+And so happy [D]Christmas (war [Dsus2]is [Dsus4]o - [D]ver)
+For black and for [Em]white (if [Em(ma7)]you [Em(add9)]want [Em]it)
+For yellow and [Asus4]red ones (war [A]is [Asus2]o - [A]ver)
+Let's stop all the [D]fight (now) [Dsus2] [Dsus4] [D]
+{eov}
+
+{soc}
+A very Merry [G]Christmas
+And a happy New [A]Year
+Let's hope it's a [Em]good one
+[G]Without any [D]fear [E]
+{eoc}
+
+{c: Outro}
+[A]War [Asus2]is [Asus4]o - [A]ver, [Bm]if [Bsus2]you [Bsus4]want [Bm]it
+[Esus4]War [E]is [E(add9)]o - [E]ver [A]now

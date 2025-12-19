@@ -159,7 +159,7 @@ Chords
 | G/D    | xx0003 |
 | G/E    | 020003 | 
 | G/F    | 1x0003 |
-| G/F#   | 2x0003 |
+| G/F#   | 2x0003 | 
 | G6     | 3x0000 |
 | G6     | 3x2000 |
 | G(add9)| 3x0203 |
@@ -282,6 +282,7 @@ Chords
 | Am         | 577555 | IRPIII   | Barre chord (Em shape)
 | Am         | 57755x | TRPIMx   | Not too easy on the thumb
 | Am6        | 5x455x | MxIRPx   |
+| Fm6        | 5x757x | TxRIPx   |
 | Am(add9)   |                   |
 | Am7        | 575555 | IRIIII   | Barre chord (Em7 shape)
 | Am7        | 5x555x | IxRRRx   |
