@@ -1,0 +1,74 @@
+{title: Honky Cat}
+{artist: Elton John}
+{key: G}
+
+{define: D13 base-fret 4 frets x 2 1 2 2 4}
+{define: D9 base-fret 4 frets x 2 1 2 2 2}
+{define: G7 base-fret 3 frets 1 3 1 2 1 1}
+{define: G13 base-fret 3 frets 1 3 1 2 3 1}
+{define: B7 base-fret 7 frets 1 3 1 2 1 1}
+{define: E7 base-fret 5 frets x 3 2 3 1 x}
+{define: D7 base-fret 3 frets x 3 2 3 1 x}
+
+{c: Intro}
+[D13] [D9] [G7] [G13]
+
+{sov}
+[D9]When I look back, boy, I must have been green
+[G7]Bopping in the country, fishing in a stream
+[D9]Looking for an answer, trying to find a sign
+[G7]Until I saw your city lights, honey, I was blind
+{eov}
+
+{soc}
+They said, [B7]get back, honky cat, better get back to the woods
+But, I [E7]quit those days and my redneck ways
+And, [D7]ooh, oh, change is gonna do me good [G7]
+You better [B7]get back, honky cat
+Living in the city ain't where it's at
+It's like [E7]trying to find gold in a silver mine
+It's like [D7]trying to drink whisky, oh, from a bottle of [G7]wine
+{eoc}
+
+{sov}
+Well, [D9]I read some books and I read some magazines
+About those [G7]high-class ladies down in New Orleans
+And all the [D9]fools back home, well, said I was a fool
+They said, [G7]oh, "Believe in the Lord" is the golden rule
+{eov}
+
+{soc}
+They said, [B7]get back, honky cat, better get back to the woods
+But, I [E7]quit those days and my redneck ways
+And, [D7]ooh, oh, change is gonna do me good [G7]
+{eoc}
+
+[D13] [D9] [G7] [G13]
+[D13] [D9] [G7] [G13]
+
+{soc}
+They said, [B7]get back, honky cat, better get back to the woods
+But, I [E7]quit those days and my redneck ways
+And, [D7]ooh, oh, change is gonna do me good [G7]
+{eoc}
+
+{sov}
+They said, [D9]stay at home, boy, you gotta tend the farm
+[G7]Living in the city, boy, is, is gonna break your heart
+But [D9]how can you stay when your heart says no
+Ha, [G7]how can you stop when your feet say go
+{eov}
+
+{soc}
+They said, [B7]get back, honky cat, better get back to the woods
+But, I [E7]quit those days and my redneck ways
+And, [D7]ooh, oh, change is gonna do me good [G7]
+You better [B7]get back, honky cat
+Living in the city ain't where it's at
+It's like [E7]trying to find gold in a silver mine
+It's like [D7]trying to drink whisky, oh, from a bottle of [G7]wine
+{eoc}
+
+{c: Outro}
+Oh yeah, [D9]get back, honky cat
+Get back, honky cat, get back, whoo [G7]

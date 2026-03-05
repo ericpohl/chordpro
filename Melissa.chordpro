@@ -1,0 +1,52 @@
+{title: Melissa}
+{artist: The Allman Brothers}
+
+{define: F#m11 base-fret 2 frets 0 3 3 1 0 0}
+{define: G#m base-fret 4 frets 0 3 3 1 0 0}
+{define: Bm/A base-fret 3 frets x 0 2 2 1 0}
+{define: C#m/A base-fret 5 frets x 0 2 2 1 0}
+{define: D/A base-fret 7 frets x 0 1 1 1 0}
+{define: A/E base-fret 6 frets 0 2 2 1 0 0}
+{define: Cma7/G frets 3 3 2 0 0 0}
+
+{c: Intro}
+[E] [F#m11] [G#m] [F#m11]
+
+{sov Verse 1}
+[E]Crossroads, [F#m11]seem to come and [G#m]go, yeah. [F#m11]
+[E]The gypsy flies from coast to [F#m11]coast
+[A]Knowing [Bm/A]many, loving [C#m/A]none, [D/A]
+[E]Bearing [F#m11]sorrow havin' [G#m]fun, [A/E]
+[Cma7/G]But back home he'll always [Bsus2]run
+To sweet [E]Melissa... [F#m11] mmm... [G#m] [F#m11]
+{eov}
+
+{sov Verse 2}
+Freight train, each car looks the same, all the same.
+And no one knows the gypsy's name
+No one hears his lonely sigh,
+There are no blankets where he lies.
+In all his deepest dreams the gypsy flies
+with sweet Melissa... mmm...
+{eov}
+
+{sob}
+[E]Again the morning's come,
+[D]Again he's on the run,
+[A]Sunbeams shining through his hair,
+[B]Appearing not to have a care.
+[C#m]Well, pick up your gear and gypsy roll [A]on, roll [B]on.
+{eob}
+
+{sov Verse 3}
+Crossroads, will you ever let him go? (lord, lord)
+Will you hide the dead man's ghost,
+Or will he lie, beneath the clay,
+Or will his spirit roll away?
+But I know that he won't stay without Melissa.
+{eov}
+
+{c: Outro}	
+[Cma7/G]Yes I know that he won't [B]stay
+Without [E]Melissa [F#m11]   [G#m]  [F#m11]
+

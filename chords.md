@@ -1,6 +1,25 @@
-Chords
+# Guitar Chords
 
-# (Mostly) Open-string Chords by Root
+- [(Mostly) Open-string Chords by Root](#mostly-open-string-chords-by-root)
+    - [C Chords](#c-chords)
+    - [D Chords](#d-chords)
+    - [Eb Chords](#eb-chords)
+    - [E Chords](#e-chords)
+    - [F Chords](#f-chords)
+    - [G Chords](#g-chords)
+    - [A Chords](#a-chords)
+    - [Bb Chords](#bb-chords)
+    - [B Chords](#b-chords)
+- [Movable Chords (no open strings)](#movable-chords-no-open-strings)
+    - [Root-6 Chords](#root-6-chords)
+    - [Root-5 Chords](#root-5-chords)
+    - [Root-4 Chords](#root-4-chords)
+    - [Other chords starting on 4th string](#other-chords-starting-on-4th-string)
+    - [A chords with open 5 string](#a-chords-with-open-5-string)
+    - [D chords with open 4 string](#d-chords-with-open-4-string)
+    - [Misc open-string chords](#misc-open-string-chords)
+
+## (Mostly) Open-string Chords by Root
 
 ## C Chords
 
@@ -13,7 +32,7 @@ Chords
 | C/E    | 0x2010 |
 | C/E    | xx2010 |
 | C/F    | 132010 | TRM0I0
-| C/G    | 332010 |
+| C/G    | 332010 | Can be used as a fuller-sounding C chord
 | C/G    | 3x2010 |
 | C/A    | x02010 | | AKA Am7
 | C/Bb   | x12010 | xIR0M0
@@ -71,6 +90,7 @@ Chords
 |--------|--------|-----------|----------|
 | Eb     | x65046 | xRM0IP    | C shape slid up 3 frets
 | Eb     | x6534x | | Essentially a C shape barre chord
+| Ebma9  | xx1031 |
 | Eb9    | xx1021 |
 | Eb9    | x65666 |
 
@@ -79,9 +99,10 @@ Chords
 |--------|--------|-----------|----------|
 | E      | 022100 |
 | E      | 0x2100 | | Sometimes useful to play the E quickly
+| E      | 0xx454 | | Fingerstyle
 | E      | xx2100 |
 | E/F#   | 2x2100 |
-| E/G#   | 4x2400 | 
+| E/G#   | 4x2400 | RxIP00
 | E/G#   | 4xx454 | | Fingerstyle
 | E/A    | x02100 |
 | E/B    | x22100 |
@@ -105,6 +126,7 @@ Chords
 | Em7    | 020000 |
 | Em7    | 022030 |
 | Em7    | xx2030 |
+| Em7    | 0xx433 |
 | Em9    | 020002 |
 | Em9    | 02x032 |
 | Em9    | 0x4030 | 
@@ -124,12 +146,14 @@ Chords
 | E7sus  | 020200 |
 | E+     | 032110 | 0RMII0 or0PRIM0 | High E can be muted
 | E7+    | 03011x | 0P0IIx
+| Em7b5  | 0x2333 | 0xIMMM or 0xIRRR
 
 ## F Chords
 | Chord  | Frets  | Fingering | Comments |
 |--------|--------|-----------|----------|
 | F      | xx3211 | xxRMII
 | F      | 10321x | T0RMIx
+| F      | 13321x | TPRMIx
 | F/G    | 3x321x |  | Movable
 | F/A    | x03211 |
 | F/C    | x3321x | | Can be used in place of a regular F chord in many situations. Movable
@@ -176,6 +200,7 @@ Chords
 | G7/D   | xx0001 |
 | G7/D   | x5343x | xPIRMx |
 | G13    | 323000 |
+| Gsus2  | 3x0233 |
 | Gsus4  | 3x0013 |
 | G7sus  | 3x0011 |
 | G7(no 3rd)| 3x303x |
@@ -188,6 +213,7 @@ Chords
 |--------|--------|-----------|----------|
 | A      | x02220 |
 | A      | x02225 | | The "long A"
+| A      | x0x655 |
 | A/B    | x2222x | | Movable
 | A/B    | x2x220 |
 | A/C#   | x4222x | | Movable
@@ -198,7 +224,7 @@ Chords
 | A/G    | 3x2220 | 
 | A/G#   | 4x2220 |
 | A6     | x02222 |
-| A(add9)| x0242x | x0IPIx |
+| A(add9)| x0242x | x0IPIx | Bar the index finger |
 | A6/9   | x02422 | x0IPII |
 | Ama7   | x02120 |
 | Ama9   | x02100 | | AKA E/A
@@ -245,6 +271,8 @@ Chords
 | Bbma9  | x1021x |
 | Bbm    | xx3321 |
 | Bbdim7 | x1012x |
+| Bb7b9  | x1010x | xI0M0x    |
+
 
 ## B Chords
 | Chord  | Frets  | Fingering | Comments |
@@ -257,6 +285,8 @@ Chords
 | Bm7    | x24232 | | Barre chord, Am7 shape
 | Bm7    | x2023x |
 | Bm7    | x20202 |
+| Bm7(add 4)| x20230 | | or x2x230
+| Bm11   | x20220 |
 | B7     | x21202 |
 | B7/F#  | 2x1202 |
 | Bsus4  | x24400 |
@@ -343,6 +373,7 @@ Chords
 | D7         | x5757x | xIRIPx   |
 | D7         | x5453x | xRMPIx   | C7 shape |
 | D9         | x54555 | xMIRRR   | 
+| Dsus2      | x5775x | xIRPIx   | Barre chord
 | D7b9       | x5454x | xRIPMx or xMIRIx |
 | D7#9       | x5456x | xMIRPx   |
 | Ddim7      | x5646x | xMRIPx   |
@@ -378,7 +409,10 @@ Chords
 Other chords starting on 4th string
 | Chord      | Frets  | Fingering | Comments |
 |------------|--------|-----------|----------|
+| C6         | xx5555 | xxIIII    | AKA C6/G
+| Cma7       | xx5557 | xxIIIR    | AKA Cma7/G
 | Cm         | xx5543 | xxRPMI    | AKA Cm/G
+| C7         | xx5556 | xxIIIM    | AKA C7/G
 
 
 A chords with open 5 string
@@ -391,8 +425,6 @@ D chords with open 4 string
 Misc open-string chords
 | Chord      | Frets  | Fingering | Comments |
 |------------|--------|-----------|----------|
-| A(add9)    | x0242x | x0IPIx    | Bar the index finger |
 | E/G#       | 4x2400 | RxIP00
-| Bb7b9      | x1010x | xI0M0x    |
 
 

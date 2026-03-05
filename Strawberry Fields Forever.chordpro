@@ -1,0 +1,70 @@
+{title: Strawberry Fields Forever}
+{artist: The Beatles}
+
+{define: Em7 frets 0 2 2 0 3 0}
+{define: Ema7 frets 0 2 1 1 0 0}
+{define: A/E frets 0 0 2 2 2 x}
+
+{soc label="Chorus"}
+[A]Let me take you down, 'cause I'm going [Em7]to Strawberry Fields
+[F#7]Nothing is real and [D]nothing to get [F#]hung about
+[D]Strawberry Fields for[A]ever
+{eoc}
+
+{sov label="Verse 1"}
+[E]Living is [Ema7]easy with [E7]eyes closed
+[F#m]Misunder[A/E]standing all you [D]see
+[D]It's getting [E]hard to be some[A]one but it all works [F#m]out
+[D]It doesn't [E]matter much to [D]me [A]
+{eov}
+
+{c: Chorus}
+
+{sov label="Verse 3"}
+No one I think is in my tree
+I mean it must be high or low
+That is you can't you know tune in but it's all right
+That is I think it's not too bad
+{eov}
+
+{c: Chorus}
+
+{sov label="Verse 4"}
+Always know, sometimes think it's me
+But you know, I know when it's a dream
+I think a "No," I mean a "Yes"
+But it's all wrong
+That is, I think I disagree
+{eov}
+
+{soc}
+[A]Let me take you down, 'cause I'm going [Em7]to Strawberry Fields
+[F#7]Nothing is real and [D]nothing to get [F#]hung about
+[D]Strawberry Fields for[A]ever [F#]
+[D]Strawberry Fields for[A]ever [F#]
+[D]Strawberry [E]Fields for[D]ever
+[A]
+{eoc}
+
+{c: Intro}
+{sot}
+     E       Ema7    E7                F#m         E           D   A
+E||--4---4---4---4---4---4----------|----------5-----------4---2---0----|
+B||--5---5---4---4---3-------7---6--|------7-----------5-------3---2----|
+G||--4---4---4---4---4--------------|--6-----------4-----------2---2----|
+D||---------------------------------|-----------------------------------|
+A||---------------------------------|-----------------------------------|
+E||---------------------------------|-----------------------------------|
+     o   .   x   .   o   .   x   .     o   .   x   .   o   .   x   .   
+{eot}
+
+{c: Before Verse 3}
+{sot}
+E||--10--9--------------------------|
+B||----------10--8------------------|
+G||------------------9---7---6------|
+D||------------------------------7--|
+A||---------------------------------|
+E||---------------------------------|
+     o   .   x   .   o   .   x   .   
+{eot}
